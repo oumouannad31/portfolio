@@ -11,6 +11,7 @@
     --roa-cream: #F3EFE4;
     --roa-dark: #171717;
     --roa-gold: #AD9548;
+    --roa-brown: #AD9548;
     --roa-gold-dark: #997500;
     --roa-white: #FFFFFF;
     --roa-muted: #706B60;
@@ -22,10 +23,9 @@
 }
 
 body {
+    font-family: "Montserrat", sans-serif;
     background-color: var(--roa-cream);
     color: var(--roa-dark);
-    font-family: "DM Sans", sans-serif;
-    line-height: 1.7;
 }
 
 h1, h2, h3, .navbar-brand {
@@ -563,4 +563,8 @@ a:focus-visible,
 button:focus-visible {
     outline: 3px solid var(--roa-brown);
     outline-offset: 4px;
+}
+
+body {
+    background-color: red !important;
 }
