@@ -1,0 +1,24 @@
+Report created: 
+	12/8/2026	5:39:43 PM
+
+Project name: oumouDiop-PSA6-MTM6203-020.aep
+
+Source files collected to: 
+	C:\Users\diop0008\OneDrive - Algonquin College\mtm-6201-020\portfolio\images\interviews-transition
+
+Source files collected: For selected comps
+
+Collected comps:  
+	Poster Animation
+	
+Number of collected files:  2
+
+Size of collected files:  69.9 MB
+
+Collected source files: 
+	C:\Users\diop0008\OneDrive - Algonquin College\Poster 2 ai.ai
+	C:\Users\diop0008\OneDrive - Algonquin College\PSA6-Files (1)\Poster 2.psd
+	
+Rendering plug-ins:
+	Classic 3D
+	
