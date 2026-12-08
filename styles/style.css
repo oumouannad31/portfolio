@@ -1,0 +1,32 @@
+/* NAVBAR */
+
+.roa-navbar {
+    background-color: #f8f6f2;
+    padding: 20px 0;
+}
+
+.roa-navbar .navbar-brand {
+    font-size: 1.4rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #222222;
+}
+
+.roa-navbar .nav-link {
+    color: #222222;
+    font-size: 0.9rem;
+    margin-left: 25px;
+    transition: color 0.3s ease;
+}
+
+.roa-navbar .nav-link:hover {
+    color: #a66b4f;
+}
+
+.roa-navbar .navbar-toggler {
+    border: none;
+}
+
+.roa-navbar .navbar-toggler:focus {
+    box-shadow: none;
+}
