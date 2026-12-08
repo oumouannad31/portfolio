@@ -1,32 +1,564 @@
+/* =========================
+   ROA STUDIO - MAIN STYLES
+========================= */
+
+:root {
+    --bs-primary: #a66b4f;
+    --bs-primary-rgb: 166, 107, 79;
+    --bs-body-bg: #f8f6f2;
+    --bs-body-color: #242321;
+
+    --roa-cream: #f8f6f2;
+    --roa-dark: #242321;
+    --roa-brown: #a66b4f;
+    --roa-muted: #77736e;
+    --roa-border: #dedbd4;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--roa-cream);
+    color: var(--roa-dark);
+    font-family: "DM Sans", sans-serif;
+    line-height: 1.7;
+}
+
+h1, h2, h3, .navbar-brand {
+    font-family: "Playfair Display", serif;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.skip-link {
+    position: absolute;
+    top: -100px;
+    left: 15px;
+    z-index: 9999;
+    background: var(--roa-dark);
+    color: white;
+    padding: 12px 18px;
+}
+
+.skip-link:focus {
+    top: 10px;
+}
+
 /* NAVBAR */
 
 .roa-navbar {
-    background-color: #f8f6f2;
-    padding: 20px 0;
+    background-color: var(--roa-cream);
+    padding: 22px 0;
+    border-bottom: 1px solid var(--roa-border);
 }
 
 .roa-navbar .navbar-brand {
-    font-size: 1.4rem;
+    font-size: 1.45rem;
     font-weight: 700;
     letter-spacing: 2px;
-    color: #222222;
+    color: var(--roa-dark);
+}
+
+.navbar-brand span {
+    color: var(--roa-brown);
 }
 
 .roa-navbar .nav-link {
-    color: #222222;
-    font-size: 0.9rem;
-    margin-left: 25px;
+    color: var(--roa-dark);
+    font-size: 0.85rem;
+    margin-left: 28px;
     transition: color 0.3s ease;
 }
 
-.roa-navbar .nav-link:hover {
-    color: #a66b4f;
-}
-
-.roa-navbar .navbar-toggler {
-    border: none;
+.roa-navbar .nav-link:hover,
+.roa-navbar .nav-link.active {
+    color: var(--roa-brown);
 }
 
 .roa-navbar .navbar-toggler:focus {
     box-shadow: none;
+}
+
+/* GENERAL */
+
+.section-padding {
+    padding: 100px 0;
+}
+
+.eyebrow {
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: var(--roa-brown);
+    margin-bottom: 28px;
+}
+
+.section-heading {
+    font-size: clamp(2.2rem, 5vw, 4.2rem);
+    line-height: 1.15;
+    margin-bottom: 28px;
+    max-width: 850px;
+}
+
+.section-heading em,
+.hero-section h1 span,
+.about-hero h1 em,
+.contact-cta h2 em,
+.journal-cta h2 em {
+    color: var(--roa-brown);
+    font-weight: 500;
+}
+
+.body-copy {
+    color: #625e58;
+    font-size: 1rem;
+    line-height: 1.9;
+    margin-bottom: 22px;
+    max-width: 720px;
+}
+
+.text-link {
+    display: inline-block;
+    font-size: 0.85rem;
+    font-weight: 700;
+    border-bottom: 1px solid var(--roa-brown);
+    padding-bottom: 6px;
+    margin-top: 12px;
+}
+
+.text-link span {
+    color: var(--roa-brown);
+    margin-left: 8px;
+}
+
+/* HOME HERO */
+
+.hero-section {
+    padding: 100px 0 70px;
+}
+
+.hero-section h1 {
+    font-size: clamp(3.5rem, 8vw, 7rem);
+    line-height: 0.98;
+    letter-spacing: -3px;
+    margin-bottom: 30px;
+}
+
+.hero-description {
+    font-size: 0.95rem;
+    color: var(--roa-muted);
+    margin-bottom: 15px;
+}
+
+.hero-artwork {
+    min-height: 430px;
+    margin-top: 65px;
+    background-color: #d8c0ae;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.hero-artwork-content {
+    width: 100%;
+    min-height: 430px;
+    padding: 45px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    background: radial-gradient(circle at 75% 30%, #ead9c9 0, transparent 30%),
+                linear-gradient(135deg, #c49a80, #e4d2c2);
+}
+
+.artwork-small,
+.artwork-number {
+    font-size: 0.7rem;
+    letter-spacing: 3px;
+    font-weight: 700;
+}
+
+.artwork-large {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(4rem, 10vw, 8rem);
+    line-height: 0.78;
+    letter-spacing: -5px;
+}
+
+.artwork-large span {
+    color: var(--roa-brown);
+}
+
+/* INTRO */
+
+.intro-section {
+    border-bottom: 1px solid var(--roa-border);
+}
+
+.intro-section .section-heading {
+    max-width: 800px;
+}
+
+/* SERVICES */
+
+.services-section {
+    background-color: #efede7;
+}
+
+.section-topline {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.service-card {
+    border-top: 1px solid #c8c2b9;
+    padding-top: 22px;
+    height: 100%;
+}
+
+.service-number {
+    color: var(--roa-brown);
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.service-card h3 {
+    font-size: 1.6rem;
+    margin: 35px 0 15px;
+}
+
+.service-card p {
+    color: var(--roa-muted);
+    font-size: 0.9rem;
+}
+
+/* SELECTED WORK */
+
+.work-intro {
+    color: var(--roa-muted);
+    max-width: 260px;
+    font-size: 0.9rem;
+}
+
+.project-visual {
+    min-height: 320px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    padding: 30px;
+    text-align: center;
+    overflow: hidden;
+}
+
+.project-visual > span {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+    line-height: 0.95;
+}
+
+.project-visual small {
+    position: absolute;
+    bottom: 20px;
+    font-size: 0.65rem;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.project-visual-one {
+    background-color: #d6e0d2;
+    color: #314b39;
+}
+
+.project-visual-two {
+    background-color: #f1c9ad;
+    color: #9d432c;
+}
+
+.project-visual-three {
+    background-color: #c5c1d7;
+    color: #38314f;
+}
+
+.project-visual-four {
+    background-color: #d9d0bf;
+    color: #514536;
+}
+
+.project-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    border-bottom: 1px solid var(--roa-border);
+}
+
+.project-info h3 {
+    font-family: "DM Sans", sans-serif;
+    font-size: 1.05rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.project-info p {
+    color: var(--roa-muted);
+    font-size: 0.8rem;
+    margin: 0;
+}
+
+.project-arrow {
+    color: var(--roa-brown);
+    font-size: 1.4rem;
+}
+
+/* JOURNAL CTA */
+
+.journal-cta {
+    background-color: #e9e2d8;
+}
+
+.journal-cta h2 {
+    font-size: clamp(3rem, 7vw, 6rem);
+    line-height: 1;
+    margin-bottom: 25px;
+}
+
+.journal-cta p:not(.eyebrow) {
+    color: var(--roa-muted);
+    margin-bottom: 30px;
+}
+
+.button-dark,
+.button-light {
+    display: inline-block;
+    padding: 15px 25px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.button-dark {
+    background-color: var(--roa-dark);
+    color: white;
+}
+
+.button-dark:hover {
+    background-color: var(--roa-brown);
+    color: white;
+}
+
+.button-light {
+    background-color: var(--roa-cream);
+    color: var(--roa-dark);
+}
+
+.button-light:hover {
+    background-color: #d8c0ae;
+    color: var(--roa-dark);
+}
+
+/* CONTACT CTA */
+
+.contact-cta {
+    padding: 100px 0;
+    background-color: var(--roa-dark);
+    color: var(--roa-cream);
+}
+
+.contact-cta h2 {
+    font-size: clamp(3rem, 7vw, 6rem);
+    line-height: 1;
+    margin-bottom: 0;
+}
+
+/* ABOUT PAGE */
+
+.about-hero {
+    padding-bottom: 80px;
+}
+
+.about-hero h1 {
+    font-size: clamp(3.5rem, 8vw, 7rem);
+    line-height: 1;
+    letter-spacing: -2px;
+    margin-bottom: 35px;
+}
+
+.about-lead {
+    max-width: 500px;
+    font-size: 1.2rem;
+    color: var(--roa-muted);
+}
+
+.about-story {
+    background-color: #efede7;
+}
+
+.value-card {
+    height: 100%;
+    padding: 25px;
+    border-top: 1px solid #c8c2b9;
+}
+
+.value-card > span {
+    color: var(--roa-brown);
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.value-card h3 {
+    font-size: 1.8rem;
+    margin: 35px 0 15px;
+}
+
+.value-card p {
+    color: var(--roa-muted);
+    font-size: 0.9rem;
+}
+
+.about-artwork {
+    min-height: 430px;
+    background: linear-gradient(145deg, #b88c73, #e1cdbb);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    text-align: center;
+}
+
+.about-artwork span {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(3rem, 7vw, 5.5rem);
+    line-height: 0.9;
+    color: var(--roa-cream);
+}
+
+.about-artwork small {
+    margin-top: 40px;
+    font-size: 0.65rem;
+    letter-spacing: 2px;
+}
+
+.approach-item {
+    display: flex;
+    gap: 25px;
+    padding: 25px 0;
+    border-bottom: 1px solid var(--roa-border);
+}
+
+.approach-item > span {
+    color: var(--roa-brown);
+    font-weight: 700;
+    font-size: 0.8rem;
+}
+
+.approach-item h3 {
+    font-family: "DM Sans", sans-serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+.approach-item p {
+    color: var(--roa-muted);
+    font-size: 0.9rem;
+    margin-bottom: 0;
+}
+
+/* FOOTER */
+
+.site-footer {
+    padding: 30px 0;
+    background-color: var(--roa-cream);
+}
+
+.footer-brand {
+    font-family: "Playfair Display", serif;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.site-footer p,
+.back-to-top {
+    color: var(--roa-muted);
+    font-size: 0.75rem;
+    margin: 0;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 991px) {
+    .roa-navbar .nav-link {
+        margin-left: 0;
+        padding: 12px 0;
+    }
+
+    .hero-section {
+        padding-top: 70px;
+    }
+
+    .hero-artwork,
+    .hero-artwork-content {
+        min-height: 350px;
+    }
+}
+
+@media (max-width: 576px) {
+    .section-padding {
+        padding: 70px 0;
+    }
+
+    .hero-section h1,
+    .about-hero h1 {
+        letter-spacing: -1px;
+    }
+
+    .hero-artwork,
+    .hero-artwork-content {
+        min-height: 280px;
+    }
+
+    .hero-artwork-content {
+        padding: 25px;
+    }
+
+    .artwork-large {
+        letter-spacing: -2px;
+    }
+
+    .project-visual {
+        min-height: 260px;
+    }
+
+    .contact-cta {
+        padding: 75px 0;
+    }
+
+    .contact-cta .button-light {
+        margin-top: 30px;
+    }
+
+    .site-footer {
+        text-align: center;
+    }
+
+    .site-footer .container {
+        justify-content: center !important;
+    }
+}
+
+/* KEYBOARD ACCESSIBILITY */
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid var(--roa-brown);
+    outline-offset: 4px;
 }
