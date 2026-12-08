@@ -3,16 +3,18 @@
 ========================= */
 
 :root {
-    --bs-primary: #a66b4f;
-    --bs-primary-rgb: 166, 107, 79;
-    --bs-body-bg: #f8f6f2;
-    --bs-body-color: #242321;
+    --bs-primary: #AD9548;
+    --bs-primary-rgb: 173, 149, 72;
+    --bs-body-bg: #F3EFE4;
+    --bs-body-color: #171717;
 
-    --roa-cream: #f8f6f2;
-    --roa-dark: #242321;
-    --roa-brown: #a66b4f;
-    --roa-muted: #77736e;
-    --roa-border: #dedbd4;
+    --roa-cream: #F3EFE4;
+    --roa-dark: #171717;
+    --roa-gold: #AD9548;
+    --roa-gold-dark: #997500;
+    --roa-white: #FFFFFF;
+    --roa-muted: #706B60;
+    --roa-border: #D8D0BD;
 }
 
 * {
