@@ -37,8 +37,7 @@ body {
 
 h1,
 h2,
-h3,
-.navbar-brand {
+h3 {
     font-family: "Playfair Display", serif;
     color: var(--roa-dark);
 }
@@ -80,42 +79,87 @@ button:focus-visible {
 /* 3. NAVBAR */
 
 .roa-navbar {
-    background-color: black;
+    background-color: var(--roa-dark);
     padding: 18px 0;
 }
 
 .roa-navbar .navbar-brand {
-    font-size: 3 rem;
+    color: var(--roa-cream);
+    font-family: "Montserrat", sans-serif;
+    font-size: 1.1rem;
     font-weight: 700;
     letter-spacing: 2px;
-    color: var(--roa-dark);
+    text-decoration: none;
 }
 
-.navbar-brand span {
+.roa-navbar .navbar-brand span {
+    color: var(--roa-gold);
+}
+
+.roa-navbar .navbar-brand:hover {
     color: var(--roa-gold);
 }
 
 .navbar-logo {
-    width: 100px;
+    width: 55px;
     height: auto;
 }
 
 .roa-navbar .nav-link {
-    color: #F7F5F0;
+    color: var(--roa-cream);
+    font-size: 1rem;
+    font-weight: 600;
+    padding: 10px 13px !important;
+    transition: color 0.2s ease;
 }
 
 .roa-navbar .nav-link:hover,
 .roa-navbar .nav-link.active {
-    color: #AD9548;
+    color: var(--roa-gold);
 }
 
-.roa-navbar .nav-link:hover,
-.roa-navbar .nav-link.active {
-    color: var(--roa-gold-dark);
+.roa-navbar .navbar-toggler {
+    border-color: var(--roa-gold);
+}
+
+.roa-navbar .navbar-toggler-icon {
+    filter: invert(1);
 }
 
 .roa-navbar .navbar-toggler:focus {
     box-shadow: none;
+}
+
+/* Navbar dropdowns */
+
+.roa-navbar .dropdown-menu {
+    background-color: var(--roa-dark);
+    border: 1px solid rgba(173, 149, 72, 0.5);
+    border-radius: 10px;
+    padding: 8px;
+    margin-top: 12px;
+    min-width: 190px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.roa-navbar .dropdown-item {
+    color: var(--roa-cream);
+    font-family: "Montserrat", sans-serif;
+    font-size: 0.9rem;
+    padding: 11px 14px;
+    border-radius: 6px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.roa-navbar .dropdown-item:hover,
+.roa-navbar .dropdown-item:focus,
+.roa-navbar .dropdown-item.active {
+    background-color: var(--roa-gold);
+    color: var(--roa-dark);
+}
+
+.roa-navbar .dropdown-toggle::after {
+    vertical-align: middle;
 }
 
 /* 4. GENERAL COMPONENTS */
@@ -170,6 +214,11 @@ button:focus-visible {
     margin-left: 8px;
 }
 
+img,
+video {
+    transition: transform 0.3s ease;
+}
+
 /* 5. BUTTONS */
 
 .button-dark,
@@ -202,6 +251,14 @@ button:focus-visible {
 .button-light:hover {
     background-color: var(--roa-stone);
     color: var(--roa-dark);
+}
+
+.button-dark:focus-visible,
+.button-light:focus-visible,
+.text-link:focus-visible,
+.project-arrow:focus-visible {
+    outline: 3px solid var(--roa-gold);
+    outline-offset: 4px;
 }
 
 /* 6. HERO SECTIONS */
@@ -358,6 +415,12 @@ button:focus-visible {
     object-fit: cover;
     margin-top: 18px;
     border-radius: 3px;
+}
+
+/* Keep graphic design work fully visible */
+.service-card img.graphic-design-image {
+    object-fit: contain;
+    background-color: var(--roa-stone);
 }
 
 /* 9. HOME — SELECTED WORK */
@@ -618,8 +681,18 @@ button:focus-visible {
 
 /* 13. ABOUT ROA STUDIO */
 
-.about-values {
-    background-color: var(--roa-cream);
+.vision-board img {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    max-height: 650px;
+    object-fit: contain;
+    margin: 0 auto;
+}
+
+.vision-board .gallery-caption {
+    text-align: center;
 }
 
 /* 14. BLOG */
@@ -762,12 +835,28 @@ button:focus-visible {
     color: var(--roa-cream);
 }
 
+.roa-contact-form textarea {
+    resize: vertical;
+    min-height: 150px;
+}
+
+.roa-contact-form .button-dark {
+    cursor: pointer;
+}
+
 /* 16. FOOTER */
 
 .site-footer {
     background-color: var(--roa-dark);
     color: var(--roa-cream);
     padding: 35px 0;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 40px;
+    padding: 45px 0;
 }
 
 .footer-brand {
@@ -792,12 +881,71 @@ button:focus-visible {
     margin-bottom: 0;
 }
 
+.footer-brand-section p {
+    color: #BDB8AD;
+    margin-top: 12px;
+}
+
+.footer-navigation,
+.footer-socials {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-navigation h3,
+.footer-socials h3 {
+    font-family: "Montserrat", sans-serif;
+    font-size: 1rem;
+    color: var(--roa-gold);
+    margin-bottom: 8px;
+}
+
+.footer-navigation a,
+.footer-socials a {
+    color: var(--roa-cream);
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: color 0.2s ease;
+}
+
+.footer-navigation a:hover,
+.footer-socials a:hover {
+    color: var(--roa-gold);
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(247, 245, 240, 0.2);
+    padding: 20px 0;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.footer-bottom p,
+.footer-bottom a {
+    color: #BDB8AD;
+    font-size: 0.85rem;
+    margin: 0;
+    text-decoration: none;
+}
+
+.footer-bottom a:hover {
+    color: var(--roa-gold);
+}
+
 /* 17. RESPONSIVE DESIGN */
 
 @media (max-width: 991px) {
     .roa-navbar .nav-link {
         margin-left: 0;
-        padding: 12px 0;
+        padding: 12px 0 !important;
+    }
+
+    .roa-navbar .dropdown-menu {
+        margin-top: 0;
+        margin-bottom: 10px;
     }
 
     .hero-section {
@@ -837,6 +985,15 @@ button:focus-visible {
     .service-card video {
         height: 220px;
     }
+
+    .footer-content {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+    }
+
+    .footer-brand-section {
+        grid-column: 1 / -1;
+    }
 }
 
 @media (max-width: 576px) {
@@ -862,6 +1019,16 @@ button:focus-visible {
         min-height: 260px;
     }
 
+    .blog-hero h1,
+    .contact-page-hero h1 {
+    font-size: clamp(2.8rem, 12vw, 4rem);
+    letter-spacing: -1px;
+    }
+
+    .contact-bottom h2 {
+    font-size: clamp(2.3rem, 10vw, 3.5rem);
+    }
+
     .contact-cta {
         padding: 75px 0;
     }
@@ -874,161 +1041,16 @@ button:focus-visible {
         text-align: center;
     }
 
-    .site-footer .container {
-        justify-content: center !important;
-    }
-}
-
-.roa-navbar .navbar-brand {
-    color: #F7F5F0;
-    font-family: 'Montserrat', sans-serif;
-    font-size: 1.1rem;
-    font-weight: 700;
-    letter-spacing: 2px;
-    text-decoration: none;
-}
-
-.roa-navbar .navbar-brand:hover {
-    color: #AD9548;
-}
-
-/* NAVIGATION DROPDOWN */
-.roa-navbar .dropdown-menu {
-    background-color: #171717;
-    border: 1px solid rgba(173, 149, 72, 0.5);
-    border-radius: 10px;
-    padding: 8px;
-    margin-top: 12px;
-    min-width: 190px;
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
-}
-
-.roa-navbar .dropdown-item {
-    color: #F7F5F0;
-    font-family: 'Montserrat', sans-serif;
-    font-size: 0.9rem;
-    padding: 11px 14px;
-    border-radius: 6px;
-    transition: background-color 0.2s ease, color 0.2s ease;
-}
-
-.roa-navbar .dropdown-item:hover,
-.roa-navbar .dropdown-item:focus,
-.roa-navbar .dropdown-item.active {
-    background-color: #AD9548;
-    color: #171717;
-}
-
-.roa-navbar .dropdown-toggle::after {
-    vertical-align: middle;
-}
-
-/* NAVBAR TYPOGRAPHY */
-.roa-navbar .nav-link {
-    font-size: 1rem;
-    font-weight: 600;
-    padding: 10px 13px !important;
-}
-
-.roa-navbar .navbar-brand {
-    font-size: 1.1rem;
-}
-
-@media (max-width: 991px) {
-    .roa-navbar .nav-link {
-        padding: 12px 0 !important;
-    }
-
-    .roa-navbar .dropdown-menu {
-        margin-top: 0;
-        margin-bottom: 10px;
-    }
-}
-
-/* FOOTER LAYOUT */
-.footer-content {
-    display: grid;
-    grid-template-columns: 2fr 1fr 1fr;
-    gap: 40px;
-    padding: 45px 0;
-}
-
-.footer-navigation,
-.footer-socials {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-}
-
-.footer-navigation h3,
-.footer-socials h3 {
-    font-family: 'Montserrat', sans-serif;
-    font-size: 1rem;
-    color: #AD9548;
-    margin-bottom: 8px;
-}
-
-.footer-navigation a,
-.footer-socials a {
-    color: #F7F5F0;
-    text-decoration: none;
-    font-size: 0.9rem;
-    transition: color 0.2s ease;
-}
-
-.footer-navigation a:hover,
-.footer-socials a:hover {
-    color: #AD9548;
-}
-
-.footer-brand-section p {
-    color: #BDB8AD;
-    margin-top: 12px;
-}
-
-.footer-bottom {
-    border-top: 1px solid rgba(247, 245, 240, 0.2);
-    padding: 20px 0;
-    display: flex;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 12px;
-}
-
-.footer-bottom p,
-.footer-bottom a {
-    color: #BDB8AD;
-    font-size: 0.85rem;
-    margin: 0;
-    text-decoration: none;
-}
-
-.footer-bottom a:hover {
-    color: #AD9548;
-}
-
-@media (max-width: 767px) {
     .footer-content {
-        grid-template-columns: 1fr 1fr;
-        gap: 30px;
+        grid-template-columns: 1fr;
     }
 
     .footer-brand-section {
-        grid-column: 1 / -1;
+        grid-column: auto;
     }
-}
 
-/* Keep the full vision board visible */
-.vision-board img {
-    display: block;
-    width: auto;
-    max-width: 100%;
-    height: auto;
-    max-height: 650px;
-    object-fit: contain;
-    margin: 0 auto;
-}
-
-.vision-board .gallery-caption {
-    text-align: center;
+    .footer-bottom {
+        justify-content: center;
+        text-align: center;
+    }
 }
