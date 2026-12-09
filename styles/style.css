@@ -891,3 +891,144 @@ button:focus-visible {
 .roa-navbar .navbar-brand:hover {
     color: #AD9548;
 }
+
+/* NAVIGATION DROPDOWN */
+.roa-navbar .dropdown-menu {
+    background-color: #171717;
+    border: 1px solid rgba(173, 149, 72, 0.5);
+    border-radius: 10px;
+    padding: 8px;
+    margin-top: 12px;
+    min-width: 190px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.roa-navbar .dropdown-item {
+    color: #F7F5F0;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.9rem;
+    padding: 11px 14px;
+    border-radius: 6px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.roa-navbar .dropdown-item:hover,
+.roa-navbar .dropdown-item:focus,
+.roa-navbar .dropdown-item.active {
+    background-color: #AD9548;
+    color: #171717;
+}
+
+.roa-navbar .dropdown-toggle::after {
+    vertical-align: middle;
+}
+
+/* NAVBAR TYPOGRAPHY */
+.roa-navbar .nav-link {
+    font-size: 1rem;
+    font-weight: 600;
+    padding: 10px 13px !important;
+}
+
+.roa-navbar .navbar-brand {
+    font-size: 1.1rem;
+}
+
+@media (max-width: 991px) {
+    .roa-navbar .nav-link {
+        padding: 12px 0 !important;
+    }
+
+    .roa-navbar .dropdown-menu {
+        margin-top: 0;
+        margin-bottom: 10px;
+    }
+}
+
+/* FOOTER LAYOUT */
+.footer-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 40px;
+    padding: 45px 0;
+}
+
+.footer-navigation,
+.footer-socials {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-navigation h3,
+.footer-socials h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1rem;
+    color: #AD9548;
+    margin-bottom: 8px;
+}
+
+.footer-navigation a,
+.footer-socials a {
+    color: #F7F5F0;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: color 0.2s ease;
+}
+
+.footer-navigation a:hover,
+.footer-socials a:hover {
+    color: #AD9548;
+}
+
+.footer-brand-section p {
+    color: #BDB8AD;
+    margin-top: 12px;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(247, 245, 240, 0.2);
+    padding: 20px 0;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.footer-bottom p,
+.footer-bottom a {
+    color: #BDB8AD;
+    font-size: 0.85rem;
+    margin: 0;
+    text-decoration: none;
+}
+
+.footer-bottom a:hover {
+    color: #AD9548;
+}
+
+@media (max-width: 767px) {
+    .footer-content {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+    }
+
+    .footer-brand-section {
+        grid-column: 1 / -1;
+    }
+}
+
+/* Keep the full vision board visible */
+.vision-board img {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    max-height: 650px;
+    object-fit: contain;
+    margin: 0 auto;
+}
+
+.vision-board .gallery-caption {
+    text-align: center;
+}
