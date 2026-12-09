@@ -12,52 +12,55 @@
     <title>Portfolio Homepage</title>
 </head>
 <body>
-    <a class="skip-link" href="#main-content">Skip to content</a>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    
     <header>
-   <nav class="navbar navbar-expand-lg roa-navbar">
-    <div class="container">
+        <!-- Nav Bar section-->
+        <nav class="navbar navbar-expand-lg roa-navbar">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center gap-2" href="index.html" aria-label="ROA Studio homepage">
+                    <img src="./images/ROA-solo-logo.png" alt="" class="navbar-logo" width="55">
+                    <span>ROA STUDIO</span>
+                </a>
 
-        <img src="./images/ROA-solo-logo.png" alt="ROA STUDIO's log" class="navbar-logo" width="100">
+                <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#mainNavbar"
+                    aria-controls="mainNavbar"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mainNavbar">
+                    <ul class="navbar-nav ms-auto">
 
-        <button class="navbar-toggler" type="button"
-            data-bs-toggle="collapse"
-            data-bs-target="#mainNavbar"
-            aria-controls="mainNavbar"
-            aria-expanded="false"
-            aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-        </button>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                        </li>
 
-        <div class="collapse navbar-collapse" id="mainNavbar">
-            <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About</a>
+                        </li>
 
-                <li class="nav-item">
-                    <a class="nav-link" aria-current="page" href="index.html">Home</a>
-                </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about-roa-studio.html">About ROA Studio</a>
+                        </li>
 
-                <li class="nav-item">
-                    <a class="nav-link" href="about.html">About</a>
-                </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="blog.html">Blog</a>
+                        </li>
 
-                <li class="nav-item">
-                    <a class="nav-link" href="about-roa-studio.html">About ROA Studio</a>
-                </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact</a>
+                        </li>
 
-                <li class="nav-item">
-                    <a class="nav-link" href="blog.html">Blog</a>
-                </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
 
-                <li class="nav-item">
-                    <a class="nav-link" href="contact.html">Contact</a>
-                </li>
-
-            </ul>
-        </div>
-
-    </div>
-</nav>
-</header>
-
+    <!--MAIN CONTENT-->
 <main id="main-content">
 
     <!-- HERO -->
@@ -77,7 +80,7 @@
                 </div>
             </div>
 
-            <div class="hero-artwork">
+            <div class="hero-artwork" role="img" aria-label="ROA Studio creative statement: Bold ideas, distinctive visuals, creative freedom">
                 <div class="hero-artwork-content">
                     <span class="artwork-small">THINK. CREATE. EXPRESS.</span>
                     <span class="artwork-large">Bold ideas.<br>Distinctive visuals.<br>Creative freedom<span>.</span></span>
@@ -161,7 +164,7 @@
             <p class="eyebrow">03 / SELECTED WORK</p>
 
             <div class="d-flex justify-content-between align-items-end flex-wrap gap-3">
-                <h2 class="section-heading">A few things <em>in progress.</em></h2>
+                <h2 class="section-heading">Selected works & <em>creative explorations.</em></h2>
                 <p class="work-intro">A selection of creative and academic explorations.</p>
             </div>
 
@@ -177,7 +180,7 @@
                                 <h3>Pawsitive Futures</h3>
                                 <p>Website concept / UX & UI design</p>
                             </div>
-                            <span class="project-arrow">↗</span>
+                            <a href="about.html" class="project-arrow" aria-label="Learn more about Pawsitive Futures">↗</a>
                         </div>
                     </article>
                 </div>
@@ -193,7 +196,7 @@
                                 <h3>Food Delivery Website</h3>
                                 <p>Web design / HTML & CSS</p>
                             </div>
-                            <span class="project-arrow">↗</span>
+                            <a href="about.html" class="project-arrow" aria-label="Learn more about Food delivery website">↗</a>
                         </div>
                     </article>
                 </div>
@@ -209,7 +212,7 @@
                                 <h3>Motion Graphics</h3>
                                 <p>Animation / Visual communication</p>
                             </div>
-                            <span class="project-arrow">↗</span>
+                            <a href="about.html" class="project-arrow" aria-label="Learn more about Motion Graphic projects">↗</a>
                         </div>
                     </article>
                 </div>
@@ -225,7 +228,7 @@
                                 <h3>Creative Explorations</h3>
                                 <p>Graphic design / Art direction</p>
                             </div>
-                            <span class="project-arrow">↗</span>
+                            <a href="about.html" class="project-arrow" aria-label="Learn more about her Creative Work">↗</a>
                         </div>
                     </article>
                 </div>

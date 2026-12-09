@@ -80,13 +80,12 @@ button:focus-visible {
 /* 3. NAVBAR */
 
 .roa-navbar {
-    background-color: var(--roa-cream);
-    padding: 22px 0;
-    border-bottom: 1px solid var(--roa-border);
+    background-color: black;
+    padding: 18px 0;
 }
 
 .roa-navbar .navbar-brand {
-    font-size: 1.45rem;
+    font-size: 3 rem;
     font-weight: 700;
     letter-spacing: 2px;
     color: var(--roa-dark);
@@ -102,11 +101,12 @@ button:focus-visible {
 }
 
 .roa-navbar .nav-link {
-    color: var(--roa-dark);
-    font-size: 0.85rem;
-    font-weight: 600;
-    margin-left: 28px;
-    transition: color 0.3s ease;
+    color: #F7F5F0;
+}
+
+.roa-navbar .nav-link:hover,
+.roa-navbar .nav-link.active {
+    color: #AD9548;
 }
 
 .roa-navbar .nav-link:hover,
@@ -877,4 +877,17 @@ button:focus-visible {
     .site-footer .container {
         justify-content: center !important;
     }
+}
+
+.roa-navbar .navbar-brand {
+    color: #F7F5F0;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-decoration: none;
+}
+
+.roa-navbar .navbar-brand:hover {
+    color: #AD9548;
 }
