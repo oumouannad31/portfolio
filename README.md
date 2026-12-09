@@ -37,3 +37,4 @@ Images and Visual Assets
 - Any externally sourced images or assets are credited to their original creators and sources.
 
 https://www.figma.com/community/file/893381127703378146
+lion picture by RT photography @ByTazi
